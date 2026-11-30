@@ -99,6 +99,8 @@ with AL Rodriguez
 - Can my 7 year old website idea work today?
   - Bad then...great now?
 
+![bg right 80%](presentation-images/rickroll-8.png)
+
 ---
 
 # Goals
@@ -129,6 +131,8 @@ with AL Rodriguez
   - Initial HTML empty
   - JS populates the page
   - Network/Computation Expensive
+
+![bg right 80%](presentation-images/rickroll-1.png)
 
 ---
 
@@ -166,6 +170,8 @@ with AL Rodriguez
   - Use Valid HTML
   - Add Security Headers
 - https://jsonld.com/perfect-lighthouse-100-scores
+
+![bg right 80%](presentation-images/rickroll-2.png)
 
 ---
 
@@ -269,6 +275,8 @@ architecture-beta
 - Repaints Lower Performance Score
 - Surprise Finding: Header repaint was costly
 
+![bg right 80%](presentation-images/rickroll-3.png)
+
 ---
 
 # Caching!
@@ -283,6 +291,8 @@ architecture-beta
 - Cache responses in Client Browser
 - Cache responses in CDN
 - Cache HTML in Cloud Storage
+
+![bg right 80%](presentation-images/rickroll-4.png)
 
 ---
 
@@ -345,6 +355,8 @@ flowchart TD
 - From testing:
   - Brotli compresses smaller
   - Zstd compresses/decompresses faster, size pretty close to Brotli
+
+![bg right 80%](presentation-images/rickroll-5.png)
 
 ---
 
@@ -409,6 +421,8 @@ flowchart TD
 - Lazy Load
   - https://web.dev/articles/browser-level-image-lazy-loading
 
+![bg right 80%](presentation-images/rickroll-6.png)
+
 ---
 
 # Images - The globalGlob.dev Way
@@ -431,6 +445,8 @@ flowchart TD
 - Clean Site
   - No console errors, HTTPS for all scripts, no blocked scripts (trackers/analytics)
 - Standards Compliant '`robots.txt`' file
+
+![bg right 80%](presentation-images/rickroll-7.png)
 
 ---
 
