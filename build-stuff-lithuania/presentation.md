@@ -101,6 +101,8 @@ with AL Rodriguez
 - Can my 7 year old website idea work today?
   - Bad then...great now?
 
+![bg right 60%](presentation-images/funke-delude-meme.jpg)
+
 ---
 
 # Goals
