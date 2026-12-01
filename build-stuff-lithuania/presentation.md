@@ -84,7 +84,7 @@ with AL Rodriguez
 - Build Time
 - Astro/Hugo/Jekyll/11ty
 
-![bg right 80%](presentation-images/rickroll-8.png)
+![bg right 80%](presentation-images/rickroll-1.png)
 
 ---
 
@@ -134,7 +134,7 @@ with AL Rodriguez
   - JS populates the page
   - Network/Computation Expensive
 
-![bg right 80%](presentation-images/rickroll-1.png)
+![bg right 80%](presentation-images/rickroll-2.png)
 
 ---
 
@@ -173,7 +173,7 @@ with AL Rodriguez
   - Add Security Headers
 - https://jsonld.com/perfect-lighthouse-100-scores
 
-![bg right 80%](presentation-images/rickroll-2.png)
+![bg right 80%](presentation-images/rickroll-3.png)
 
 ---
 
@@ -277,7 +277,7 @@ architecture-beta
 - Repaints Lower Performance Score
 - Surprise Finding: Header repaint was costly
 
-![bg right 80%](presentation-images/rickroll-3.png)
+![bg right 80%](presentation-images/rickroll-4.png)
 
 ---
 
@@ -294,7 +294,7 @@ architecture-beta
 - Cache responses in CDN
 - Cache HTML in Cloud Storage
 
-![bg right 80%](presentation-images/rickroll-4.png)
+![bg right 80%](presentation-images/rickroll-5.png)
 
 ---
 
@@ -358,7 +358,7 @@ flowchart TD
   - Brotli compresses smaller
   - Zstd compresses/decompresses faster, size pretty close to Brotli
 
-![bg right 80%](presentation-images/rickroll-5.png)
+![bg right 80%](presentation-images/rickroll-6.png)
 
 ---
 
@@ -423,7 +423,7 @@ flowchart TD
 - Lazy Load
   - https://web.dev/articles/browser-level-image-lazy-loading
 
-![bg right 80%](presentation-images/rickroll-6.png)
+![bg right 80%](presentation-images/rickroll-7.png)
 
 ---
 
@@ -448,7 +448,7 @@ flowchart TD
   - No console errors, HTTPS for all scripts, no blocked scripts (trackers/analytics)
 - Standards Compliant '`robots.txt`' file
 
-![bg right 80%](presentation-images/rickroll-7.png)
+![bg right 80%](presentation-images/rickroll-8.png)
 
 ---
 
