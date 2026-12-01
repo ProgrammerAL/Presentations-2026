@@ -48,7 +48,7 @@ with AL Rodriguez
 - https://globalGlob.dev
 - Articles/Videos/Newsletter
 - Deployed December 18, 2025
-- Secret: Satire
+- Open Secret: Satire
 
 ![bg right 100%](presentation-images/globalglob-socal-media-images.png)
 
@@ -84,6 +84,8 @@ with AL Rodriguez
 - Build Time
 - Astro/Hugo/Jekyll/11ty
 
+![bg right 80%](presentation-images/rickroll-8.png)
+
 ---
 
 # (Today) Typical CMS
@@ -98,8 +100,6 @@ with AL Rodriguez
 - Jokes...on the internet
 - Can my 7 year old website idea work today?
   - Bad then...great now?
-
-![bg right 80%](presentation-images/rickroll-8.png)
 
 ---
 
