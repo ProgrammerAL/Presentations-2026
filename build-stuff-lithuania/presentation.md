@@ -207,7 +207,7 @@ with AL Rodriguez
 
 ---
 
-# Static Site - The Normal Way
+# Pre-Rendered Site - The Normal Way
 
 - Pages Written at Dev Time
 - Mix Static with Dynamic Requests
@@ -216,7 +216,7 @@ with AL Rodriguez
 
 ---
 
-# Static Site - The globalGlob.dev Way
+# Pre-Rendered Site - The globalGlob.dev Way
 
 - Some Static Pages
   - /about, /disclaimer, /staff
@@ -228,7 +228,7 @@ with AL Rodriguez
 
 ---
 
-# Static Site - The globalGlob.dev Way - Static Pages
+# Pre-Rendered Site - The globalGlob.dev Way - Static Pages
 
 - Hand written
 - Minimal '`Lit`' modules
