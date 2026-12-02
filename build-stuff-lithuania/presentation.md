@@ -54,6 +54,22 @@ with AL Rodriguez
 
 ---
 
+# (Today) Typical Static Site Generator
+
+- Astro/Hugo/Jekyll/11ty
+- Build Time
+
+![bg right 80%](presentation-images/rickroll-1.png)
+
+---
+
+# (Today) Typical CMS
+
+- TinyCMS/Pico/WonderCMS/StaticCMS
+- Live Edits
+
+---
+
 # (2018) What if I made my own static site generator?
 
 - And made it crazy?!
@@ -76,22 +92,7 @@ with AL Rodriguez
 - How do you update styles?
 - What does/doesn't get cached?
 - Idea Abandoned: 2018
-
----
-
-# (Today) Typical Static Site Generator
-
-- Build Time
-- Astro/Hugo/Jekyll/11ty
-
-![bg right 80%](presentation-images/rickroll-1.png)
-
----
-
-# (Today) Typical CMS
-
-- Live Edits
-- TinyCMS/Pico/WonderCMS/StaticCMS
+- Bonus: Personal Blog did small version of this
 
 ---
 
@@ -319,6 +320,28 @@ architecture-beta
 - Arbitrary string for
   - Cache Id
   - globalGlob(*\*/\*) uses timestamp content is generated
+
+![bg right 90%](presentation-images/cache-architecture.svg)
+
+<!-- 
+architecture-beta
+    service site(server)[Site]
+    service siteApi(server)[Site API]
+    service storageApi(server)[Storage API]
+    service publisherApi(server)[Publisher API]
+    service r2(disk)[Cloudflare R2]
+    service kv(disk)[Cloudflare KV]
+
+    site:R -- L:siteApi
+    siteApi:T -- B:r2
+    r2:R -- L:storageApi
+    siteApi:T -- B:kv
+    siteApi:R -- L:publisherApi
+    publisherApi:T -- B:storageApi
+
+    align row kv r2 storageApi
+    align row site siteApi publisherApi
+-->
 
 ---
 
