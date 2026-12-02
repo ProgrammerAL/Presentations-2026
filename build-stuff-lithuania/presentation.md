@@ -362,14 +362,21 @@ flowchart TD
 
 ---
 
-# Cache Responses - The globalGlob.dev Way - Query String
+# Cache Responses - The globalGlob.dev Way - Query String Problems
 
 - Remove Query String
   - '`?a=123&b=456`' vs '`?b=456&a=123`'
   - https://calendar.perfplanet.com/2025/fixing-the-url-params-performance-penalty
 - Anyone can add query string
   - https://community.cloudflare.com/t/facebook-now-adds-fbclid-query-string-to-urls-busting-cloudflares-cache/40355
+
+---
+
+# Cache Responses - The globalGlob.dev Way - Query String Fixes
+
 - Use Cloudflare setting to ignore Query String for CDN Cache
+- Don't use and Query String parameters
+  - `https://globalglob.dev/categories/news/3` vs `https://globalglob.dev/categories/news?page=3`
 
 ---
 
@@ -391,7 +398,7 @@ flowchart TD
   - Text Only
   - HTML/CSS/JS/SVG
 - Cloudflare doesn't compress images in realtime
-  - Add code to pre-compress images - zstd
+  - Add code to pre-compress images - Brotli
 
 ---
 
