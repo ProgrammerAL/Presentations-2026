@@ -37,12 +37,6 @@ with AL Rodriguez
 
 ---
 
-# Content Warning
-
-- Bad Ideas Ahead
-
----
-
 # globalGlob(*\*/\*)
 
 - https://globalGlob.dev
@@ -54,7 +48,7 @@ with AL Rodriguez
 
 ---
 
-# (Today) Typical Static Site Generator
+# Typical Static Site Generator
 
 - Astro/Hugo/Jekyll/11ty
 - Build Time
@@ -63,7 +57,7 @@ with AL Rodriguez
 
 ---
 
-# (Today) Typical CMS
+# Typical CMS
 
 - TinyCMS/Pico/WonderCMS/StaticCMS
 - Live Edits
