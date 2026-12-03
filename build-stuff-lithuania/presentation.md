@@ -64,9 +64,8 @@ with AL Rodriguez
 
 # (2018) What if I made my own static site generator?
 
-- Blog Site
-- Users upload a post
-- Site generates the HTML, stores in cloud storage
+- CMS for Blog Site
+- User uploads Markdown -> converted to HTML -> stored in cloud storage
 - All requests receive that HTML
 - Started work in 2018
 
@@ -413,7 +412,7 @@ flowchart TD
 
 1. Minify CSS
 1. Minify JS
-1. Inline CSS/JS into HTML
+1. Inline CSS into HTML
 1. Generate HTML from template
 1. Insert other inline HTML - if needed
 1. Minify this
