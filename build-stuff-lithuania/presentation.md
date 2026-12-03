@@ -223,7 +223,7 @@ with AL Rodriguez
 
 ---
 
-# globalGlob.dev Dynamic Page Content Strategy
+# globalGlob.dev Generated Page Content Strategy
 
 ![bg right 90%](presentation-images/cache-architecture.svg)
 
@@ -251,13 +251,14 @@ architecture-beta
 
 # Dynamic Content - The globalGlob.dev Way
 
+- Prefer static HTML over JS updates
+  - Re-generate page when needed
 - Site Header is *sometimes* dynamic
   - Lit Component vs Handlebars at Runtime vs Static File Insertion
-- Re-generate page when needed, or want to
 
 ---
 
-# For Performance: Limit Dynamic Content
+# Performance: Limit Dynamic Content
 
 - Repaints Lower Performance Score
 - Surprise Finding: Header repaint was costly
