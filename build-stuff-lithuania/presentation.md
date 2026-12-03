@@ -29,9 +29,7 @@ with AL Rodriguez
 
 - @ProgrammerAL and https://ProgrammerAL.com
 - Freelance Affiliate at https://globalGlob.dev 
-  - Index 0 for Dev News
-- Customer Success Engineer
-  - Duende Software
+- Customer Success Engineer at Duende Software
 
 ![bg right 80%](presentation-images/presentation_link_qrcode.png)
 
@@ -66,12 +64,6 @@ with AL Rodriguez
 
 # (2018) What if I made my own static site generator?
 
-- And made it crazy?!
-
----
-
-# My Vision
-
 - Blog Site
 - Users upload a post
 - Site generates the HTML, stores in cloud storage
@@ -92,7 +84,7 @@ with AL Rodriguez
 
 # 2025 - I want to make jokes
 
-- Jokes...on the internet
+- Jokes on the internet
 - Can my 7 year old website idea work today?
   - Bad then...great now?
 
@@ -162,7 +154,6 @@ with AL Rodriguez
 # To Reach Maximum Lighthouse
 
 - Make it Fast
-  - Static HTML
 - Make it Right
   - Use Valid HTML
   - Add Security Headers
@@ -302,13 +293,6 @@ architecture-beta
 
 ---
 
-# Cache Responses - The globalGlob.dev Way
-
-- Use '`etag`' heavily
-- Remove query string
-
----
-
 # Cache Responses - The globalGlob.dev Way - ETag
 
 - Arbitrary string for
@@ -358,7 +342,7 @@ flowchart TD
 
 # Cache Responses - The globalGlob.dev Way - Query String Problems
 
-- Remove Query String
+- Different Query Strings
   - '`?a=123&b=456`' vs '`?b=456&a=123`'
   - https://calendar.perfplanet.com/2025/fixing-the-url-params-performance-penalty
 - Anyone can add query string
@@ -447,15 +431,15 @@ flowchart TD
 - Lazy Load
   - https://web.dev/articles/browser-level-image-lazy-loading
 
-![bg right 80%](presentation-images/rickroll-7.png)
-
 ---
 
 # Images - The globalGlob.dev Way
 
-- Pre-compress with zstd
+- Pre-compress with Brotli
 - Generate multiple images for size range (small, medium, large)
   - For non-SVG
+
+![bg right 80%](presentation-images/rickroll-7.png)
 
 ---
 
