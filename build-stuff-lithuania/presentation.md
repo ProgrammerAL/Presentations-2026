@@ -35,6 +35,13 @@ with AL Rodriguez
 
 ---
 
+# Content Warning
+
+- Don't do these things
+- Don't get yourself fired
+
+---
+
 # globalGlob(*\*/\*)
 
 - https://globalGlob.dev
@@ -463,7 +470,8 @@ flowchart TD
 # Review
 
 - Pre-generate Content
-- Responsive Images
 - Minimize What's Downloaded
+- Responsive Images
+- Don't do the same things globalGlob(*/**) did
 
 ![bg right 80%](presentation-images/presentation_link_qrcode.png)
