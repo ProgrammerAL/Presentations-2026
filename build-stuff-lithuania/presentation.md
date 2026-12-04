@@ -40,6 +40,8 @@ with AL Rodriguez
 - Don't do these things
 - Don't get yourself fired
 
+![bg right 80%](presentation-images/rickroll-1.png)
+
 ---
 
 # globalGlob(*\*/\*)
@@ -57,8 +59,6 @@ with AL Rodriguez
 
 - Astro/Hugo/Jekyll/11ty
 - Build Time
-
-![bg right 80%](presentation-images/rickroll-1.png)
 
 ---
 
